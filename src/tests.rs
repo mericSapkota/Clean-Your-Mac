@@ -36,7 +36,7 @@ fn inaccessible_and_missing() {
     let (_t, p) = temp();
     let blocked = p.join("blocked");
     fs::create_dir(&blocked).unwrap();
-    fs::set_permissions(&blocked, fs::Permissions::from_mode(0)).unwrap();
+    fs::set_permissions(&blocked, fs::Permissions::from_mode(0o000)).unwrap();
     let db = scan_at(&p, false);
     fs::set_permissions(&blocked, fs::Permissions::from_mode(0o700)).unwrap();
     assert!(db.errors > 0 && db.nodes[0].incomplete);
