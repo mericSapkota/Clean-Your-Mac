@@ -2,10 +2,7 @@
 
 A keyboard-driven macOS storage explorer and cleaner written in Rust. The included executable is for Apple silicon. Launch it in Terminal at 80 × 24 or larger.
 
-```sh
-cd ~/mess/macOSCleaner
-./macclean
-```
+**[Download the latest release →](https://github.com/mericSapkota/Clean-Your-Mac/releases/latest)**
 
 No installation, elevated privileges or automatic scan. Run as your own user. Press **s** to begin. Scans only collect information. If your startup disk is almost full, begin with Smart Scan. A large index can use hundreds of MiB of memory, and Deep Scan reads substantially more data.
 
